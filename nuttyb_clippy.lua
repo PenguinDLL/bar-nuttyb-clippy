@@ -44,7 +44,6 @@ function widget:GetInfo()
   
   function widget:Update()
     local current_time = Spring.GetGameSeconds()
-    -- Spring.Echo(current_time .. " >=? " .. (WAIT_TIME_S + start_time))
     if current_time > (WAIT_TIME_S + start_time) then
       say(TIPS[tip_counter])
       tip_counter = tip_counter + 1
