@@ -6,4 +6,4 @@ This is a reference to our good desktop assistant from the 90s. This widget is s
 
 ## How to use
 
-Download the `.lua` widget file and drop it in your widget directory. You can enable it in game with `F11`.
+Download the `.lua` widget file and drop it in your widget directory. You can enable it in game with `F11 > search NuttyB Clippy`.
