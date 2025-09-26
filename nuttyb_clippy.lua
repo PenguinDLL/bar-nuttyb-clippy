@@ -20,6 +20,8 @@ function widget:GetInfo()
   
   -- list of tips to say in the game
   -- ! does not support https links, i don't know why
+  -- from https://pastebin.com/raw/uzTx4ugU
+  -- last updated on 2025-09-27
   local TIPS = {
     "Rcore's configurator with useful Links: rcorex.github.io/nuttyb-config/", 
     "NuttyB discussion Thread on BAR Discord: discord.com/channels/549281623154229250/1168959237641216131", 
