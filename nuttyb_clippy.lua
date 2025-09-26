@@ -92,7 +92,6 @@ function widget:GetInfo()
   
   function say(tip)
     local spring_command = "say (NuttyB-Clippy)" .. tip
-    Spring.Echo(spring_command)
     Spring.SendCommands({spring_command})
   end
   
